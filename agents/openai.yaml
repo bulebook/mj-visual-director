@@ -1,0 +1,7 @@
+interface:
+  display_name: "MJ Visual Director"
+  short_description: "Direct scenes and translate intent into executable MJ prompts"
+  default_prompt: "Use $mj-visual-director to direct my scene, translate abstract intent into visible relationships, and write a Midjourney-ready prompt."
+
+policy:
+  allow_implicit_invocation: true
